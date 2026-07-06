@@ -1,0 +1,45 @@
+# 策略配置
+
+# 移动平均线交叉策略
+moving_average_cross:
+  enabled: true
+  short_window: 10
+  long_window: 30
+  buy_threshold: 0.01
+  sell_threshold: -0.01
+
+# 布林带策略
+bollinger_bands:
+  enabled: true
+  window: 20
+  num_std: 2
+  entry_zscore: -2.0
+  exit_zscore: 0.0
+
+# RSI策略
+rsi_strategy:
+  enabled: true
+  window: 14
+  oversold: 30
+  overbought: 70
+
+# MACED策略
+maced_strategy:
+  enabled: true
+  fast_period: 12
+  slow_period: 26
+  signal_period: 9
+
+# 双均线策略
+dual_moving_average:
+  enabled: true
+  short_period: 5
+  long_period: 20
+
+# 海龟交易策略
+turtle_trading:
+  enabled: false
+  entry_period: 20
+  exit_period: 10
+  atr_period: 14
+  risk_per_trade: 0.02
